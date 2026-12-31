@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large raw dataset (133 MB)
+household_power_consumption.txt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+desktop.ini
